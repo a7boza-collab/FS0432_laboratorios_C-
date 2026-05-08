@@ -1,0 +1,38 @@
+===Programa de gestion de Notas===
+Ingresa las notas (0.0 a 100.0).
+Escribe -1 para terminar.
+
+Ingresa una nota: Nota guardada.
+Ingresa una nota: Nota guardada.
+Ingresa una nota: Nota guardada.
+Ingresa una nota: Nota guardada.
+Ingresa una nota: Nota guardada.
+Ingresa una nota: Nota guardada.
+Ingresa una nota: Nota guardada.
+Ingresa una nota: Nota guardada.
+Ingresa una nota: Nota guardada.
+Ingresa una nota: Nota guardada.
+Cantidad de Notas: 10
+
+Lista de notas: 
+Nota 1:85
+Nota 2:90
+Nota 3:89
+Nota 4:90
+Nota 5:87
+Nota 6:67
+Nota 7:90
+Nota 8:78
+Nota 9:90
+Nota 10:99
+
+Clasificacion: 
+sobresalientes: 5
+aprobadas: 5
+reprobadas: 0
+
+promedio: 86.5
+
+NOTAS EXTREMAS:
+nota mas alta: 99
+nota mas baja: 67
